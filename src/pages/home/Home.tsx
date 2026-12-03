@@ -1,10 +1,12 @@
 import { Link } from "react-router";
 import {
   FaReact, FaJsSquare, FaGitAlt, FaNodeJs, FaDocker, FaDatabase, FaRobot, FaAws, FaTerminal, FaBrain,
+  FaHtml5, FaCss3Alt, FaMobileAlt, FaUsers, FaComments,
 } from "react-icons/fa";
 import {
   SiTypescript, SiRedux, SiFirebase, SiSass, SiVite, SiMongodb, SiPostgresql, SiExpress, SiRedis, SiOpenai, SiCloudflare,
   SiSocketdotio, SiJest, SiTailwindcss, SiPython, SiFastapi, SiScikitlearn, SiPandas, SiNumpy, SiDuckdb,
+  SiReactrouter, SiJsonwebtokens,
 } from "react-icons/si";
 import { BsStars } from "react-icons/bs";
 import { FEATURED_PROJECTS } from "../../data/projects";
@@ -17,6 +19,7 @@ const SKILLS = [
   { icon: <SiPostgresql />, name: "PostgreSQL", highlight: true },
   { icon: <SiMongodb />, name: "MongoDB", highlight: true },
   { icon: <SiRedis />, name: "Redis", highlight: true },
+  { icon: <SiJsonwebtokens />, name: "JWT Auth" },
   { icon: <SiSocketdotio />, name: "Socket.io" },
   { icon: <SiJest />, name: "Jest" },
   // Frontend
@@ -26,6 +29,10 @@ const SKILLS = [
   { icon: <SiRedux />, name: "Redux" },
   { icon: <SiSass />, name: "SCSS" },
   { icon: <SiTailwindcss />, name: "Tailwind" },
+  { icon: <SiReactrouter />, name: "React Router" },
+  { icon: <FaHtml5 />, name: "HTML5" },
+  { icon: <FaCss3Alt />, name: "CSS3" },
+  { icon: <FaMobileAlt />, name: "Responsive Design" },
   // DevOps & Tools
   { icon: <FaDocker />, name: "Docker" },
   { icon: <FaAws />, name: "AWS" },
@@ -35,6 +42,7 @@ const SKILLS = [
   { icon: <FaDatabase />, name: "REST APIs" },
   { icon: <SiFirebase />, name: "Firebase" },
   { icon: <SiVite />, name: "Vite" },
+  { icon: <FaUsers />, name: "Agile" },
   // AI / Machine Learning (Jarvis)
   { icon: <SiPython />, name: "Python" },
   { icon: <SiFastapi />, name: "FastAPI" },
@@ -47,6 +55,7 @@ const SKILLS = [
   { icon: <BsStars />, name: "Claude" },
   { icon: <SiOpenai />, name: "Codex" },
   { icon: <FaRobot />, name: "Cursor" },
+  { icon: <FaComments />, name: "ChatGPT" },
 ];
 
 
@@ -57,11 +66,12 @@ function Home() {
         <div className="Hero_content">
           <p className="Hero_greeting">Hi, I'm</p>
           <h1 className="Hero_name">Ashot Grigoryan</h1>
-          <h2 className="Hero_title">Full Stack Developer</h2>
+          <h2 className="Hero_title">Full Stack Developer | Python / ML</h2>
           <p className="Hero_tagline">
             3+ years of experience building modern web applications end-to-end.
             From React frontends to Node.js APIs and database design — I deliver
-            full-stack solutions with clean, production-ready code.
+            full-stack solutions with clean, production-ready code. Now working on
+            machine learning and neural networks in Python (Jarvis).
           </p>
           <div className="Hero_actions">
             <Link to="/projects" className="Hero_btn Hero_btn--primary">
@@ -81,6 +91,7 @@ function Home() {
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">experience</span>: <span className="c-string">'3+ years'</span>,</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">frontend</span>: [<span className="c-string">'React'</span>, <span className="c-string">'TypeScript'</span>, <span className="c-string">'Redux'</span>],</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">backend</span>: [<span className="c-string">'Node.js'</span>, <span className="c-string">'Express'</span>, <span className="c-string">'MongoDB'</span>],</span>
+            <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">ml</span>: [<span className="c-string">'Python'</span>, <span className="c-string">'LightGBM'</span>, <span className="c-string">'scikit-learn'</span>],</span>
             <span className="Hero_codeLine">{"}"}</span>
           </div>
         </div>
