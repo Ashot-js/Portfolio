@@ -12,7 +12,7 @@ export const ABOUT_TEXTS: Record<Language, { title: string; paragraphs: string[]
     paragraphs: [
       "I'm a full stack developer with 3+ years of experience, based in Yerevan, Armenia. I build web applications end-to-end — from React frontends with TypeScript to Node.js/Express APIs backed by PostgreSQL, MongoDB, and Redis.",
       "I've shipped production applications including authentication systems, e-commerce platforms, and real-time communication tools. I'm comfortable across the entire stack: UI design, state management, REST API design, database modeling, caching, and deployment with Docker. Now I'm working on machine learning and neural networks in Python (Jarvis project).",
-      "I believe in writing clean, maintainable code and solving real problems. Every project in my portfolio represents a challenge I tackled from concept to deployment.",
+      "I believe in writing clean, maintainable code, working as a team and solving real problems. Every project in my portfolio represents a challenge I tackled from concept to deployment.",
     ],
   },
 
@@ -21,7 +21,7 @@ export const ABOUT_TEXTS: Record<Language, { title: string; paragraphs: string[]
     paragraphs: [
       "Я full stack разработчик с опытом более 3 лет из Еревана, Армения. Создаю веб-приложения от начала до конца — от React-фронтенда с TypeScript до Node.js/Express API с PostgreSQL, MongoDB и Redis.",
       "Я выпустил production-приложения, включая системы аутентификации, e-commerce платформы и инструменты реального времени. Работаю уверенно на всём стеке: UI, state management, REST API, моделирование баз данных, кэширование и деплой с Docker. Сейчас занимаюсь машинным обучением и нейросетями на Python (проект Jarvis).",
-      "Я верю в чистый, поддерживаемый код и решение реальных задач. Каждый проект в моём портфолио — это вызов, который я принял от концепции до деплоя.",
+      "Я верю в чистый, поддерживаемый код, работу в команде и решение реальных задач. Каждый проект в моём портфолио — это вызов, который я принял от концепции до деплоя.",
     ],
   },
 
@@ -30,7 +30,7 @@ export const ABOUT_TEXTS: Record<Language, { title: string; paragraphs: string[]
     paragraphs: [
       "Ես Full-stack ծրագրավորող եմ Երևանից՝ 3+ տարվա փորձով։ Մշակում եմ վեբ հավելվածներ սկզբից մինչև վերջ՝ React frontend-ից (TypeScript-ով) մինչև Node.js/Express API-ներ, որոնք աշխատում են PostgreSQL, MongoDB և Redis տվյալների բազաներով։ ",
       "Իմ փորձառությունը ներառում է պատրաստի պրոդուկտների թողարկում, այդ թվում՝ նույնականացման համակարգեր (authentication), էլեկտրոնային առևտրի հարթակներ և իրական ժամանակում հաղորդակցման գործիքներ։ Ազատ տիրապետում եմ ամբողջ ստեկին՝ UI դիզայն, state management, REST API-ների նախագծում, տվյալների բազաների մոդելավորում, քեշավորում և դեպլոյ (deployment)՝ Docker-ի կիրառմամբ։ Այժմ զբաղվում եմ մեքենայական ուսուցմամբ և նեյրոնային ցանցերով Python-ով (Jarvis նախագիծ)։",
-      "Կողմնակից եմ մաքուր, պահպանվող կոդ գրելուն և իրական խնդիրներ լուծելուն։ Իմ պորտֆոլիոյի յուրաքանչյուր նախագիծ մի մարտահրավեր է, որը ես հաղթահարել եմ՝ գաղափարից մինչև վերջնական թողարկում"
+      "Կողմնակից եմ մաքուր, պահպանվող կոդ գրելուն, թիմային աշխատանքին և իրական խնդիրներ լուծելուն։ Իմ պորտֆոլիոյի յուրաքանչյուր նախագիծ մի մարտահրավեր է, որը ես հաղթահարել եմ՝ գաղափարից մինչև վերջնական թողարկում"
     ],
   },
 };
@@ -70,3 +70,6 @@ export const EDUCATION = [
     text: "Studied core CS fundamentals including algorithms, data structures, networking, databases, and software engineering principles. Studies were interrupted by the Artsakh war.",
   },
 ];
+
+/** As in the CV ("Sport"). */
+export const SPORT = ["Champion of Armenia in boxing", "Named among the top 10 athletes of Armenia"];

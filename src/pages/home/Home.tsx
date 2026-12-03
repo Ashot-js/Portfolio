@@ -12,37 +12,8 @@ import { BsStars } from "react-icons/bs";
 import { FEATURED_PROJECTS } from "../../data/projects";
 import "./Home.scss";
 
+// Names and order — as in the CV (Tech Stack): AI / ML, Backend, Frontend, DevOps & Tools, AI Tools.
 const SKILLS = [
-  // Backend (highlighted)
-  { icon: <FaNodeJs />, name: "Node.js", highlight: true },
-  { icon: <SiExpress />, name: "Express", highlight: true },
-  { icon: <SiPostgresql />, name: "PostgreSQL", highlight: true },
-  { icon: <SiMongodb />, name: "MongoDB", highlight: true },
-  { icon: <SiRedis />, name: "Redis", highlight: true },
-  { icon: <SiJsonwebtokens />, name: "JWT Auth" },
-  { icon: <SiSocketdotio />, name: "Socket.io" },
-  { icon: <SiJest />, name: "Jest" },
-  // Frontend
-  { icon: <FaReact />, name: "React" },
-  { icon: <SiTypescript />, name: "TypeScript" },
-  { icon: <FaJsSquare />, name: "JavaScript" },
-  { icon: <SiRedux />, name: "Redux" },
-  { icon: <SiSass />, name: "SCSS" },
-  { icon: <SiTailwindcss />, name: "Tailwind" },
-  { icon: <SiReactrouter />, name: "React Router" },
-  { icon: <FaHtml5 />, name: "HTML5" },
-  { icon: <FaCss3Alt />, name: "CSS3" },
-  { icon: <FaMobileAlt />, name: "Responsive Design" },
-  // DevOps & Tools
-  { icon: <FaDocker />, name: "Docker" },
-  { icon: <FaAws />, name: "AWS" },
-  { icon: <SiCloudflare />, name: "Cloudflare" },
-  { icon: <FaTerminal />, name: "SSH" },
-  { icon: <FaGitAlt />, name: "Git" },
-  { icon: <FaDatabase />, name: "REST APIs" },
-  { icon: <SiFirebase />, name: "Firebase" },
-  { icon: <SiVite />, name: "Vite" },
-  { icon: <FaUsers />, name: "Agile" },
   // AI / Machine Learning (Jarvis)
   { icon: <SiPython />, name: "Python" },
   { icon: <SiFastapi />, name: "FastAPI" },
@@ -51,7 +22,37 @@ const SKILLS = [
   { icon: <SiPandas />, name: "pandas" },
   { icon: <SiNumpy />, name: "NumPy" },
   { icon: <SiDuckdb />, name: "DuckDB" },
-  // AI Tooling
+  // Backend (highlighted)
+  { icon: <FaNodeJs />, name: "Node.js", highlight: true },
+  { icon: <SiExpress />, name: "Express", highlight: true },
+  { icon: <SiPostgresql />, name: "PostgreSQL", highlight: true },
+  { icon: <SiMongodb />, name: "MongoDB", highlight: true },
+  { icon: <SiRedis />, name: "Redis", highlight: true },
+  { icon: <FaDatabase />, name: "REST API" },
+  { icon: <SiJsonwebtokens />, name: "JWT Auth" },
+  { icon: <SiSocketdotio />, name: "Socket.io" },
+  { icon: <SiJest />, name: "Jest" },
+  // Frontend
+  { icon: <FaReact />, name: "React 19" },
+  { icon: <SiTypescript />, name: "TypeScript" },
+  { icon: <FaJsSquare />, name: "JavaScript (ES6+)" },
+  { icon: <SiRedux />, name: "Redux Toolkit" },
+  { icon: <SiReactrouter />, name: "React Router" },
+  { icon: <FaHtml5 />, name: "HTML5" },
+  { icon: <FaCss3Alt />, name: "CSS3" },
+  { icon: <SiSass />, name: "SCSS" },
+  { icon: <SiTailwindcss />, name: "Tailwind CSS" },
+  { icon: <FaMobileAlt />, name: "Responsive Design" },
+  // DevOps & Tools
+  { icon: <FaDocker />, name: "Docker" },
+  { icon: <FaAws />, name: "AWS" },
+  { icon: <SiCloudflare />, name: "Cloudflare" },
+  { icon: <FaTerminal />, name: "SSH" },
+  { icon: <FaGitAlt />, name: "Git / GitHub" },
+  { icon: <SiFirebase />, name: "Firebase" },
+  { icon: <SiVite />, name: "Vite" },
+  { icon: <FaUsers />, name: "Agile" },
+  // AI Tools
   { icon: <BsStars />, name: "Claude" },
   { icon: <SiOpenai />, name: "Codex" },
   { icon: <FaRobot />, name: "Cursor" },

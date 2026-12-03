@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "../../components/ui/button/Button";
-import { ABOUT_TEXTS, EDUCATION, EXPERIENCE, LANGUAGES, type Language } from "../../data/about";
+import { ABOUT_TEXTS, EDUCATION, EXPERIENCE, LANGUAGES, SPORT, type Language } from "../../data/about";
 import "./About.scss";
 
 const TIMELINES = [
@@ -94,6 +94,15 @@ export default function About() {
           </div>
         </section>
       ))}
+
+      <section className="About_section">
+        <h2 className="About_sectionTitle">Sport</h2>
+        <div className="About_bio">
+          {SPORT.map((s) => (
+            <p key={s} className="About_bioText">{s}</p>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }
