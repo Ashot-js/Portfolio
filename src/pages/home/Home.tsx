@@ -80,6 +80,9 @@ function Home() {
             <Link to="/contact" className="Hero_btn Hero_btn--secondary">
               Contact Me
             </Link>
+            <a href="/cv-ashot-grigoryan.pdf" download="Ashot-Grigoryan-CV.pdf" className="Hero_btn Hero_btn--secondary">
+              Download CV
+            </a>
           </div>
         </div>
 
