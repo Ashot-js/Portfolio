@@ -220,7 +220,7 @@
   max-width: 1200px;
   margin: 0 auto;
 
-  // Four projects: 2×2 on desktop and tablet, one column on phones.
+  // First project (Jarvis) — full row on top, the other four 2×2; one column on phones.
   &_grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -233,6 +233,10 @@
     text-align: center;
     margin-top: 36px;
   }
+}
+
+.ProjectCard--wide {
+  grid-column: 1 / -1;
 }
 
 .ProjectCard {

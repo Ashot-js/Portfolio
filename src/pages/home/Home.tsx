@@ -112,13 +112,13 @@ function Home() {
       <section className="Featured">
         <h2 className="Section_title">Featured Projects</h2>
         <div className="Featured_grid">
-          {FEATURED_PROJECTS.map((project) => (
+          {FEATURED_PROJECTS.map((project, i) => (
             <a
               key={project.title}
               href={project.live}
               target="_blank"
               rel="noreferrer"
-              className="ProjectCard"
+              className={i === 0 ? "ProjectCard ProjectCard--wide" : "ProjectCard"}
             >
               <h3 className="ProjectCard_title">{project.title}</h3>
               <p className="ProjectCard_desc">{project.description}</p>
