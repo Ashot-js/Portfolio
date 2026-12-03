@@ -1,7 +1,8 @@
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router";
 import {
   FaReact, FaJsSquare, FaGitAlt, FaNodeJs, FaDocker, FaDatabase, FaRobot, FaAws, FaTerminal, FaBrain,
-  FaHtml5, FaCss3Alt, FaMobileAlt, FaUsers, FaComments,
+  FaHtml5, FaCss3Alt, FaMobileAlt, FaUsers, FaComments, FaChevronDown,
 } from "react-icons/fa";
 import {
   SiTypescript, SiRedux, SiFirebase, SiSass, SiVite, SiMongodb, SiPostgresql, SiExpress, SiRedis, SiOpenai, SiCloudflare,
@@ -11,6 +12,56 @@ import {
 import { BsStars } from "react-icons/bs";
 import { FEATURED_PROJECTS } from "../../data/projects";
 import "./Home.scss";
+
+const CV_FILES = [
+  { label: "English", href: "/cv-ashot-grigoryan-en.pdf", file: "Ashot-Grigoryan-CV.pdf" },
+  { label: "Հայերեն", href: "/cv-ashot-grigoryan.pdf", file: "Ashot-Grigoryan-CV-HY.pdf" },
+];
+
+/** "Download CV" asks which language: a small menu under the button (English / Armenian). */
+function CvButton() {
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+
+  // Close on outside click or Escape.
+  useEffect(() => {
+    if (!open) return;
+    const onClick = (e: MouseEvent) => {
+      if (!box.current?.contains(e.target as Node)) setOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", onClick);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onClick);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  return (
+    <div className="Cv" ref={box}>
+      <button
+        type="button"
+        className="Hero_btn Hero_btn--secondary Cv_btn"
+        aria-haspopup="menu"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+      >
+        Download CV <FaChevronDown className={open ? "Cv_arrow Cv_arrow--open" : "Cv_arrow"} />
+      </button>
+      {open && (
+        <div className="Cv_menu" role="menu">
+          <p className="Cv_title">CV language</p>
+          {CV_FILES.map((cv) => (
+            <a key={cv.href} role="menuitem" href={cv.href} download={cv.file} onClick={() => setOpen(false)}>
+              {cv.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
 
 // Names and order — as in the CV (Tech Stack): AI / ML, Backend, Frontend, DevOps & Tools, AI Tools.
 const SKILLS = [
@@ -81,18 +132,7 @@ function Home() {
             <Link to="/contact" className="Hero_btn Hero_btn--secondary">
               Contact Me
             </Link>
-            <a href="/cv-ashot-grigoryan-en.pdf" download="Ashot-Grigoryan-CV.pdf" className="Hero_btn Hero_btn--secondary">
-              Download CV
-            </a>
-            <a
-              href="/cv-ashot-grigoryan.pdf"
-              download="Ashot-Grigoryan-CV-HY.pdf"
-              className="Hero_cvAlt"
-              title="CV in Armenian (PDF)"
-              aria-label="Download CV in Armenian"
-            >
-              HY
-            </a>
+            <CvButton />
           </div>
         </div>
 
