@@ -81,8 +81,17 @@ function Home() {
             <Link to="/contact" className="Hero_btn Hero_btn--secondary">
               Contact Me
             </Link>
-            <a href="/cv-ashot-grigoryan.pdf" download="Ashot-Grigoryan-CV.pdf" className="Hero_btn Hero_btn--secondary">
+            <a href="/cv-ashot-grigoryan-en.pdf" download="Ashot-Grigoryan-CV.pdf" className="Hero_btn Hero_btn--secondary">
               Download CV
+            </a>
+            <a
+              href="/cv-ashot-grigoryan.pdf"
+              download="Ashot-Grigoryan-CV-HY.pdf"
+              className="Hero_cvAlt"
+              title="CV in Armenian (PDF)"
+              aria-label="Download CV in Armenian"
+            >
+              HY
             </a>
           </div>
         </div>

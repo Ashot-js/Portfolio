@@ -26,3 +26,5 @@ dist-ssr
 # Database
 db.json
 *.tsbuildinfo
+# CV (PDF with phone number) — served by the site only, not stored in the public repo
+public/cv-*.pdf
