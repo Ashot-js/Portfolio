@@ -1,10 +1,10 @@
 import { Link } from "react-router";
 import {
-  FaReact, FaJsSquare, FaGitAlt, FaNodeJs, FaDocker, FaDatabase, FaRobot, FaAws, FaTerminal,
+  FaReact, FaJsSquare, FaGitAlt, FaNodeJs, FaDocker, FaDatabase, FaRobot, FaAws, FaTerminal, FaBrain,
 } from "react-icons/fa";
 import {
   SiTypescript, SiRedux, SiFirebase, SiSass, SiVite, SiMongodb, SiPostgresql, SiExpress, SiRedis, SiOpenai, SiCloudflare,
-  SiSocketdotio, SiJest, SiTailwindcss,
+  SiSocketdotio, SiJest, SiTailwindcss, SiPython, SiFastapi, SiScikitlearn, SiPandas, SiNumpy, SiDuckdb,
 } from "react-icons/si";
 import { BsStars } from "react-icons/bs";
 import { FEATURED_PROJECTS } from "../../data/projects";
@@ -35,6 +35,14 @@ const SKILLS = [
   { icon: <FaDatabase />, name: "REST APIs" },
   { icon: <SiFirebase />, name: "Firebase" },
   { icon: <SiVite />, name: "Vite" },
+  // AI / Machine Learning (Jarvis)
+  { icon: <SiPython />, name: "Python" },
+  { icon: <SiFastapi />, name: "FastAPI" },
+  { icon: <FaBrain />, name: "LightGBM" },
+  { icon: <SiScikitlearn />, name: "scikit-learn" },
+  { icon: <SiPandas />, name: "pandas" },
+  { icon: <SiNumpy />, name: "NumPy" },
+  { icon: <SiDuckdb />, name: "DuckDB" },
   // AI Tooling
   { icon: <BsStars />, name: "Claude" },
   { icon: <SiOpenai />, name: "Codex" },

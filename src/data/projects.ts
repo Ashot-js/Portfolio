@@ -13,6 +13,13 @@ const FREE_TIER_NOTE =
 
 export const PROJECTS: Project[] = [
   {
+    title: "Jarvis — ML Trading Signals (in progress)",
+    description:
+      "Neural network and machine learning program (working title \"Jarvis\") that will provide entry points for spot crypto trading. Local server, real-time Binance data over WebSocket, 7+ year historical archive, strict walk-forward validation of models, React dashboard.",
+    tech: ["Python", "FastAPI", "LightGBM", "scikit-learn", "DuckDB", "React", "TypeScript"],
+    featured: true,
+  },
+  {
     title: "gtnel.com — Business Directory",
     description:
       "Live business directory for Armenia on its own domain: categories, reviews, job listings, chat, owner and admin moderation, SEO. Runs on my own server with HTTPS, monitoring and backups.",
