@@ -65,7 +65,7 @@ function CvButton() {
 
 // Names and order — as in the CV (Tech Stack): AI / ML, Backend, Frontend, DevOps & Tools, AI Tools.
 const SKILLS = [
-  // AI / Machine Learning (Jarvis)
+  // AI / Machine Learning (Sigmora)
   { icon: <SiPython />, name: "Python" },
   { icon: <SiFastapi />, name: "FastAPI" },
   { icon: <FaBrain />, name: "LightGBM" },
@@ -123,7 +123,7 @@ function Home() {
             3+ years of experience building modern web applications end-to-end.
             From React frontends to Node.js APIs and database design — I deliver
             full-stack solutions with clean, production-ready code. Now working on
-            machine learning and neural networks in Python (Jarvis).
+            machine learning and neural networks in Python (Sigmora).
           </p>
           <div className="Hero_actions">
             <Link to="/projects" className="Hero_btn Hero_btn--primary">

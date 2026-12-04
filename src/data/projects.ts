@@ -13,9 +13,9 @@ const FREE_TIER_NOTE =
 
 export const PROJECTS: Project[] = [
   {
-    title: "Jarvis — ML Trading Signals (in progress)",
+    title: "Sigmora — ML Trading Signals (in progress)",
     description:
-      "Neural network and machine learning program (working title \"Jarvis\") that will provide entry points for spot crypto trading. Local server, real-time Binance data over WebSocket, 7+ year historical archive, strict walk-forward validation of models, React dashboard.",
+      "Neural network and machine learning program (working title \"Sigmora\") that will provide entry points for spot crypto trading. Local server, real-time Binance data over WebSocket, 7+ year historical archive, strict walk-forward validation of models, React dashboard.",
     tech: ["Python", "FastAPI", "LightGBM", "scikit-learn", "DuckDB", "React", "TypeScript"],
     featured: true,
   },
