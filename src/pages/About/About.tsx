@@ -1,17 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import Button from "../../components/ui/button/Button";
-import { ABOUT_TEXTS, EDUCATION, EXPERIENCE, LANGUAGES, SPORT, type Language } from "../../data/about";
+import { ABOUT, LANGUAGES, type Language } from "../../data/about";
 import "./About.scss";
-
-const TIMELINES = [
-  { title: "Experience", items: EXPERIENCE },
-  { title: "Education", items: EDUCATION },
-];
 
 export default function About() {
   const [lang, setLang] = useState<Language>("en");
   const [open, setOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
+  const t = ABOUT[lang];
 
   // Close the language menu on outside click or Escape.
   useEffect(() => {
@@ -29,17 +25,17 @@ export default function About() {
   }, [open]);
 
   return (
-    <div className="AboutPage">
+    <div className="AboutPage" lang={lang}>
       <section className="About_hero">
         <div className="About_avatar">AG</div>
         <h1 className="About_name">Ashot Grigoryan</h1>
-        <p className="About_role">Full Stack Developer</p>
-        <p className="About_location">Armenia, Yerevan</p>
+        <p className="About_role">{t.role}</p>
+        <p className="About_location">{t.location}</p>
       </section>
 
       <section className="About_section">
         <div className="About_sectionHeader">
-          <h2 className="About_sectionTitle">About Me</h2>
+          <h2 className="About_sectionTitle">{t.headings.about}</h2>
           <div className="About_lang" ref={menuRef}>
             <Button
               variant="lang"
@@ -69,14 +65,17 @@ export default function About() {
         </div>
 
         <div className="About_bio">
-          <h3 className="About_bioTitle">{ABOUT_TEXTS[lang].title}</h3>
-          {ABOUT_TEXTS[lang].paragraphs.map((p, i) => (
+          <h3 className="About_bioTitle">{t.title}</h3>
+          {t.paragraphs.map((p, i) => (
             <p key={i} className="About_bioText">{p}</p>
           ))}
         </div>
       </section>
 
-      {TIMELINES.map(({ title, items }) => (
+      {[
+        { title: t.headings.experience, items: t.experience },
+        { title: t.headings.education, items: t.education },
+      ].map(({ title, items }) => (
         <section key={title} className="About_section">
           <h2 className="About_sectionTitle">{title}</h2>
           <div className="Timeline">
@@ -96,9 +95,9 @@ export default function About() {
       ))}
 
       <section className="About_section">
-        <h2 className="About_sectionTitle">Sport</h2>
+        <h2 className="About_sectionTitle">{t.headings.sport}</h2>
         <div className="About_bio">
-          {SPORT.map((s) => (
+          {t.sport.map((s) => (
             <p key={s} className="About_bioText">{s}</p>
           ))}
         </div>
