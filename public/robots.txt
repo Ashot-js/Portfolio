@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mysite2025-25a7b.web.app/sitemap.xml
+Sitemap: https://ashot-grigoryan.web.app/sitemap.xml

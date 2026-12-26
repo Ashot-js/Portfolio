@@ -120,7 +120,7 @@ function Home() {
           <h1 className="Hero_name">Ashot Grigoryan</h1>
           <h2 className="Hero_title">Full Stack Developer | Python / ML</h2>
           <p className="Hero_tagline">
-            3+ years of experience building modern web applications end-to-end.
+            2+ years of experience building modern web applications end-to-end.
             From React frontends to Node.js APIs and database design — I deliver
             full-stack solutions with clean, production-ready code. Now working on
             machine learning and neural networks in Python (Sigmora).
@@ -141,7 +141,7 @@ function Home() {
             <span className="Hero_codeLine"><span className="c-keyword">const</span> <span className="c-var">developer</span> = {"{"}</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">name</span>: <span className="c-string">'Ashot Grigoryan'</span>,</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">role</span>: <span className="c-string">'Full Stack Developer'</span>,</span>
-            <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">experience</span>: <span className="c-string">'3+ years'</span>,</span>
+            <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">experience</span>: <span className="c-string">'2+ years'</span>,</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">frontend</span>: [<span className="c-string">'React'</span>, <span className="c-string">'TypeScript'</span>, <span className="c-string">'Redux'</span>],</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">backend</span>: [<span className="c-string">'Node.js'</span>, <span className="c-string">'Express'</span>, <span className="c-string">'MongoDB'</span>],</span>
             <span className="Hero_codeLine Hero_codeLine--indent"><span className="c-key">ml</span>: [<span className="c-string">'Python'</span>, <span className="c-string">'LightGBM'</span>, <span className="c-string">'scikit-learn'</span>],</span>

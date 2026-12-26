@@ -2,7 +2,8 @@
   "firestore": {
     "rules": "firestore.rules"
   },
-  "hosting": {
+  "hosting": [{
+    "site": "ashot-grigoryan",
     "public": "dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "headers": [
@@ -26,5 +27,13 @@
       }
     ],
     "rewrites": [{ "source": "**", "destination": "/index.html" }]
-  }
+  }, {
+    "site": "mysite2025-25a7b",
+    "public": "dist",
+    "ignore": ["**"],
+    "redirects": [
+      { "source": "/", "destination": "https://ashot-grigoryan.web.app/", "type": 301 },
+      { "source": "/:path*", "destination": "https://ashot-grigoryan.web.app/:path", "type": 301 }
+    ]
+  }]
 }

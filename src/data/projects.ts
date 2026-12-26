@@ -60,7 +60,7 @@ export const PROJECTS: Project[] = [
       "This portfolio — built with React 19, TypeScript, Vite, and Firebase. Features multilingual support, lazy-loaded routes, and responsive design.",
     tech: ["React 19", "TypeScript", "SCSS", "Vite", "Firebase"],
     github: "https://github.com/Ashot-js/Portfolio",
-    live: "https://mysite2025-25a7b.web.app",
+    live: "https://ashot-grigoryan.web.app",
   },
   {
     title: "Task Management API",
